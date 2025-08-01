@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-25T15:01:21 IST" name="Default Suite" finished-at="2025-07-25T15:15:09 IST" duration-ms="828244">
+    <groups>
+    </groups>
+    <test started-at="2025-07-25T15:01:21 IST" name="Hackathon" finished-at="2025-07-25T15:15:09 IST" duration-ms="828244">
+      <class name="com.cts.hackathonproject.testrunners.TestScenario2">
+        <test-method is-config="true" signature="preSetUp()[pri:0, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:01:21 IST" name="preSetUp" finished-at="2025-07-25T15:01:31 IST" duration-ms="9853" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preSetUp -->
+        <test-method signature="verifyIfExploreCategoriesPageIsPresent([Ljava.lang.String;)[pri:0, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:01:31 IST" name="verifyIfExploreCategoriesPageIsPresent" data-provider="hdp" finished-at="2025-07-25T15:02:07 IST" duration-ms="35970" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@3a26ec8d]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyIfExploreCategoriesPageIsPresent -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:02:07 IST" name="closeBrowser" finished-at="2025-07-25T15:02:08 IST" duration-ms="382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="preSetUp()[pri:0, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:02:08 IST" name="preSetUp" finished-at="2025-07-25T15:02:16 IST" duration-ms="8064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preSetUp -->
+        <test-method signature="verifyIfAllOptionsAreDisplayed([Ljava.lang.String;)[pri:1, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:02:16 IST" name="verifyIfAllOptionsAreDisplayed" data-provider="hdp" finished-at="2025-07-25T15:03:19 IST" duration-ms="63101" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@7ab4ae59]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyIfAllOptionsAreDisplayed -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:03:19 IST" name="closeBrowser" finished-at="2025-07-25T15:04:19 IST" duration-ms="60100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="preSetUp()[pri:0, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:04:19 IST" name="preSetUp" finished-at="2025-07-25T15:04:33 IST" duration-ms="13540" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preSetUp -->
+        <test-method signature="clickOnRequiredCategory([Ljava.lang.String;)[pri:2, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:04:33 IST" name="clickOnRequiredCategory" data-provider="hdp" finished-at="2025-07-25T15:06:10 IST" duration-ms="97214" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@48eb001a]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickOnRequiredCategory -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:06:10 IST" name="closeBrowser" finished-at="2025-07-25T15:06:28 IST" duration-ms="18579" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="preSetUp()[pri:0, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:06:28 IST" name="preSetUp" finished-at="2025-07-25T15:06:38 IST" duration-ms="9722" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preSetUp -->
+        <test-method signature="extractListOfLanguagesOffered([Ljava.lang.String;)[pri:3, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:06:38 IST" name="extractListOfLanguagesOffered" data-provider="hdp" finished-at="2025-07-25T15:08:16 IST" duration-ms="98419" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@4a8a0099]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- extractListOfLanguagesOffered -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:08:16 IST" name="closeBrowser" finished-at="2025-07-25T15:08:17 IST" duration-ms="281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="preSetUp()[pri:0, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:08:17 IST" name="preSetUp" finished-at="2025-07-25T15:08:23 IST" duration-ms="6375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preSetUp -->
+        <test-method signature="extractLevelsPerLanguage([Ljava.lang.String;)[pri:4, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:08:23 IST" name="extractLevelsPerLanguage" data-provider="hdp" finished-at="2025-07-25T15:10:07 IST" duration-ms="103325" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@2cca611f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- extractLevelsPerLanguage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:10:07 IST" name="closeBrowser" finished-at="2025-07-25T15:10:07 IST" duration-ms="264" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="preSetUp()[pri:0, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:10:07 IST" name="preSetUp" finished-at="2025-07-25T15:10:16 IST" duration-ms="9620" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preSetUp -->
+        <test-method signature="getCountOfLanguages([Ljava.lang.String;)[pri:5, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:10:16 IST" name="getCountOfLanguages" data-provider="hdp" finished-at="2025-07-25T15:11:57 IST" duration-ms="100490" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@4a070cf0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getCountOfLanguages -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:11:57 IST" name="closeBrowser" finished-at="2025-07-25T15:11:57 IST" duration-ms="587" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="preSetUp()[pri:0, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:11:58 IST" name="preSetUp" finished-at="2025-07-25T15:12:07 IST" duration-ms="9012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preSetUp -->
+        <test-method signature="getCountOfLevels([Ljava.lang.String;)[pri:6, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:12:07 IST" name="getCountOfLevels" data-provider="hdp" finished-at="2025-07-25T15:14:47 IST" duration-ms="160727" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@4ed18798]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getCountOfLevels -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.cts.hackathonproject.testrunners.TestScenario2@6aba2b86]" started-at="2025-07-25T15:14:47 IST" name="closeBrowser" finished-at="2025-07-25T15:15:09 IST" duration-ms="21708" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.cts.hackathonproject.testrunners.TestScenario2 -->
+    </test> <!-- Hackathon -->
+  </suite> <!-- Default Suite -->
+</testng-results>
